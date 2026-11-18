@@ -2,7 +2,7 @@
   "id": "YAN022",
   "code": "YAN022",
   "name": "林秉豐",
-  "photo": "https://lh3.googleusercontent.com/2JasS4zQIX2JRbEnw1rZGF5P5g-P5U71r0PA4JJl1YjhKj2UdS733mSGNW1941wMfajhXNLsLOK1TsAY78kqbNzZ6ufdKCnN2SzHD6BSuVXEiosqgeXnw30cQlWRG9WihDhmdjYopUw3vxeQNXV-67MqZt87JveiDF5cWi_Qz8ybje8du6RDIYLf04Sq7F8XTsrEH84iQ0edivwCA0CyHZKI57ra0uSBvljFvu9fcWsNDFTiZ35SGK4DGo4XCmzV9ij10TW8l7RLcs_L-lWuuji0h2Ny3485kQ1o_RmsRdHtIVCdctgGmSgl42_XGP-OFVRpkHTNOtlKCeK7hg__sG4QqpQFOSzt2YoVwP3Ksp5esNabEnp7tcgmQbJw5_dYpQu8TDHrlFIcSvCmURMUZpZfE4mvG3w9Slq_I4Pn5UfdS4kRVVf6Snov_gJryUZjjTVg1_zf7N7c2U9tJYeNkU3Ze-K1YTFmyQkzlXUeHwk5OiZvdAu9DBySxBWylQnZdqkPEFsDM3UjbcoJZKjcuMO_T3KqhLREK1YAv5fFbK1ISlcEjYDAwwhoIVMcGiYRwGyN4HNJS_EQ99Wfr6NIKtL0dKneMAVErGgowZMn6Pot0uJD_lb-QiBMv7KFneKnsP76KD6yEUv4wXrPH7YQ9ayYyr3ChkCWsyiTydrpMYIMpLks6J47bmknyDcIAIO8isZK4xpswOACRYqtpA=w310-h335-no",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczMwCyrHwMnPZFNUNLP41SQjhQmjyuFIL_81QjAdIhXftA2dK4BSJHdncqtYKP4bWeMB1mzvoXV7iqDKKEyPynh4Xu4eMtK-LaL7a3gkzuWvB2xlRIBFhjcRBzhbhYfnIdR1nj0qhHFnrNJ5HW--AJdTFw=w491-h543",
   "career": {
     "debut": 2014,
     "teams": [
@@ -16,7 +16,7 @@
       "team": "陽明OB",
       "number": "36",
       "batting": {
-        "games": 6,
+        "games": 7,
         "pa": 2,
         "ab": 2,
         "hits": 0,
@@ -33,15 +33,15 @@
         "totalBases": 0
       },
       "pitching": {
-        "games": 6,
-        "ip": 22,
-        "bf": 84,
-        "so": 23,
-        "bb": 5,
-        "h": 17,
+        "games": 7,
+        "ip": 24,
+        "bf": 98,
+        "so": 25,
+        "bb": 8,
+        "h": 22,
         "hr": 0,
-        "r": 5,
-        "er": 3,
+        "r": 9,
+        "er": 7,
         "w": 4,
         "l": 0,
         "sv": 0,
@@ -50,26 +50,26 @@
         "csAttempts": 0
       },
       "pitchingCalculated": {
-        "era": 1.2272727272727273,
-        "whip": 1,
-        "fip": 1.790909601,
-        "kPer9": 9.409090909090908,
-        "bbPer9": 2.0454545454545454,
-        "hPer9": 6.954545454545454,
+        "era": 2.625,
+        "whip": 1.25,
+        "fip": 2.116667177,
+        "kPer9": 9.375,
+        "bbPer9": 3,
+        "hPer9": 8.25,
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 1079,
-        "hits": 1535,
-        "hr": 1086,
-        "rbi": 1453,
-        "avg": 1122,
+        "rc": 1080,
+        "hits": 1534,
+        "hr": 1077,
+        "rbi": 1457,
+        "avg": 1124,
         "w": 3,
-        "sv": 1604,
-        "so": 8,
-        "era": 1122,
-        "whip": 1,
-        "fip": 10
+        "sv": 1605,
+        "so": 9,
+        "era": 1124,
+        "whip": 3,
+        "fip": 12
       }
     },
     {

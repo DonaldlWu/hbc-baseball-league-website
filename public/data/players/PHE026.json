@@ -16,21 +16,21 @@
       "team": "飛尼克斯",
       "number": "107",
       "batting": {
-        "games": 2,
-        "pa": 7,
-        "ab": 7,
-        "hits": 5,
+        "games": 3,
+        "pa": 12,
+        "ab": 11,
+        "hits": 7,
         "singles": 2,
-        "doubles": 3,
+        "doubles": 5,
         "triples": 0,
         "hr": 0,
-        "rbi": 1,
-        "runs": 4,
-        "bb": 0,
+        "rbi": 5,
+        "runs": 7,
+        "bb": 1,
         "so": 0,
-        "sb": 0,
+        "sb": 1,
         "sf": 0,
-        "totalBases": 8
+        "totalBases": 12
       },
       "pitching": {
         "games": 1,
@@ -59,16 +59,16 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 144,
-        "hits": 127,
-        "hr": 1258,
-        "rbi": 340,
-        "avg": 1122,
-        "w": 24,
-        "sv": 1477,
-        "so": 150,
-        "era": 1122,
-        "whip": 579,
+        "rc": 95,
+        "hits": 92,
+        "hr": 1356,
+        "rbi": 108,
+        "avg": 1124,
+        "w": 26,
+        "sv": 1479,
+        "so": 152,
+        "era": 1124,
+        "whip": 602,
         "fip": 0
       }
     }

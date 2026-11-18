@@ -18,9 +18,9 @@
       "team": "ACES",
       "number": "7",
       "batting": {
-        "games": 7,
-        "pa": 34,
-        "ab": 31,
+        "games": 8,
+        "pa": 38,
+        "ab": 35,
         "hits": 17,
         "singles": 7,
         "doubles": 4,
@@ -29,7 +29,7 @@
         "rbi": 12,
         "runs": 16,
         "bb": 2,
-        "so": 3,
+        "so": 4,
         "sb": 3,
         "sf": 1,
         "totalBases": 35
@@ -61,15 +61,15 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 1,
-        "hits": 3,
-        "hr": 2,
-        "rbi": 8,
-        "avg": 8,
-        "w": 1467,
-        "sv": 1427,
-        "so": 171,
-        "era": 1122,
+        "rc": 2,
+        "hits": 4,
+        "hr": 3,
+        "rbi": 9,
+        "avg": 16,
+        "w": 1470,
+        "sv": 1430,
+        "so": 175,
+        "era": 1124,
         "whip": 95,
         "fip": 0
       }

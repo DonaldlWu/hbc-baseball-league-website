@@ -17,9 +17,9 @@
       "team": "莫拉克",
       "number": "7",
       "batting": {
-        "games": 7,
-        "pa": 1,
-        "ab": 1,
+        "games": 8,
+        "pa": 3,
+        "ab": 3,
         "hits": 0,
         "singles": 0,
         "doubles": 0,
@@ -28,7 +28,7 @@
         "rbi": 0,
         "runs": 0,
         "bb": 0,
-        "so": 0,
+        "so": 2,
         "sb": 0,
         "sf": 0,
         "totalBases": 0
@@ -60,17 +60,17 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 1060,
-        "hits": 1517,
-        "hr": 1053,
-        "rbi": 1430,
-        "avg": 1122,
+        "rc": 1106,
+        "hits": 1557,
+        "hr": 1128,
+        "rbi": 1498,
+        "avg": 1124,
         "w": 1609,
-        "sv": 1602,
-        "so": 51,
-        "era": 1122,
+        "sv": 1603,
+        "so": 56,
+        "era": 1124,
         "whip": 40,
-        "fip": 60
+        "fip": 57
       }
     },
     {

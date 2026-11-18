@@ -1,0 +1,52 @@
+{
+  "id": "YCT148",
+  "code": "YCT148",
+  "name": "江禮宏",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczN0HL672xcSFJ8icURghWz6PBuoV-TKx0mj0ENOhCp0joUGhlDdQgBS6hISqqDZFwY062dnB9sTolIWjQtUPILX__OqKIOmP0dIOBWljhDQM-_3pnmfMQ2E3fGpzpgokkPfhXFyVXtKXF_O-ocRWwFx=w262-h335",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "永春TB"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "永春TB",
+      "number": "102",
+      "batting": {
+        "games": 0,
+        "pa": 0,
+        "ab": 0,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 748,
+        "hits": 634,
+        "hr": 159,
+        "rbi": 552,
+        "avg": 1124,
+        "w": 347,
+        "sv": 307,
+        "so": 476,
+        "era": 1124,
+        "whip": 1124,
+        "fip": 0
+      }
+    }
+  ]
+}

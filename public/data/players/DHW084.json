@@ -1,0 +1,52 @@
+{
+  "id": "DHW084",
+  "code": "DHW084",
+  "name": "梁楷杰",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczOeEJ_s7_vJtK-QWEBQXdiywgu_C7mFdy-6LQ_OvziNjvzeKkqJmUL2nfDx_gV2zAADCmSqNCfgFKSQ6ZboqN14_t4T6jPsUlqLO23d28b6BsI7VdGZplHsfkxCus-Nm6yaM-GCplP_SSOrdjD_YatQ4g=w863-h576",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "DH戰將"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "DH戰將",
+      "number": "67",
+      "batting": {
+        "games": 1,
+        "pa": 4,
+        "ab": 3,
+        "hits": 1,
+        "singles": 0,
+        "doubles": 1,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 1,
+        "bb": 1,
+        "so": 1,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 2
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 388,
+        "hits": 423,
+        "hr": 1145,
+        "rbi": 1508,
+        "avg": 1124,
+        "w": 873,
+        "sv": 833,
+        "so": 1002,
+        "era": 1124,
+        "whip": 1124,
+        "fip": 0
+      }
+    }
+  ]
+}

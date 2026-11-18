@@ -16,21 +16,21 @@
       "team": "木柵OB",
       "number": "52",
       "batting": {
-        "games": 8,
-        "pa": 4,
-        "ab": 4,
-        "hits": 2,
-        "singles": 2,
+        "games": 9,
+        "pa": 9,
+        "ab": 9,
+        "hits": 4,
+        "singles": 4,
         "doubles": 0,
         "triples": 0,
         "hr": 0,
-        "rbi": 1,
-        "runs": 1,
+        "rbi": 2,
+        "runs": 4,
         "bb": 0,
-        "so": 1,
+        "so": 2,
         "sb": 0,
         "sf": 0,
-        "totalBases": 2
+        "totalBases": 4
       },
       "pitching": {
         "games": 6,
@@ -59,17 +59,17 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 371,
-        "hits": 300,
-        "hr": 1172,
-        "rbi": 317,
-        "avg": 1122,
-        "w": 57,
-        "sv": 1581,
-        "so": 60,
-        "era": 1122,
+        "rc": 274,
+        "hits": 189,
+        "hr": 1296,
+        "rbi": 268,
+        "avg": 1124,
+        "w": 60,
+        "sv": 1584,
+        "so": 63,
+        "era": 1124,
         "whip": 41,
-        "fip": 48
+        "fip": 47
       }
     },
     {

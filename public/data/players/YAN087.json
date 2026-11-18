@@ -17,7 +17,7 @@
       "team": "ACES",
       "number": "87",
       "batting": {
-        "games": 7,
+        "games": 8,
         "pa": 7,
         "ab": 7,
         "hits": 0,
@@ -34,12 +34,12 @@
         "totalBases": 0
       },
       "pitching": {
-        "games": 5,
-        "ip": 18,
-        "bf": 86,
-        "so": 21,
-        "bb": 17,
-        "h": 18,
+        "games": 6,
+        "ip": 20,
+        "bf": 97,
+        "so": 22,
+        "bb": 18,
+        "h": 22,
         "hr": 0,
         "r": 14,
         "er": 8,
@@ -51,26 +51,26 @@
         "csAttempts": 0
       },
       "pitchingCalculated": {
-        "era": 4,
-        "whip": 1.9444444444444444,
+        "era": 3.6,
+        "whip": 2,
         "fip": 3.700001077,
-        "kPer9": 10.5,
-        "bbPer9": 8.5,
-        "hPer9": 9,
+        "kPer9": 9.9,
+        "bbPer9": 8.1,
+        "hPer9": 9.9,
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 1120,
+        "rc": 1122,
         "hits": 1597,
-        "hr": 1267,
-        "rbi": 1567,
-        "avg": 1122,
+        "hr": 1250,
+        "rbi": 1566,
+        "avg": 1124,
         "w": 5,
-        "sv": 1601,
-        "so": 11,
-        "era": 1122,
-        "whip": 21,
-        "fip": 39
+        "sv": 1602,
+        "so": 12,
+        "era": 1124,
+        "whip": 20,
+        "fip": 37
       }
     },
     {

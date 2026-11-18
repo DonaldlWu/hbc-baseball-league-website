@@ -16,21 +16,21 @@
       "team": "HOLYBAT",
       "number": "7",
       "batting": {
-        "games": 9,
-        "pa": 33,
-        "ab": 30,
-        "hits": 10,
-        "singles": 9,
+        "games": 10,
+        "pa": 37,
+        "ab": 32,
+        "hits": 11,
+        "singles": 10,
         "doubles": 0,
         "triples": 1,
         "hr": 0,
-        "rbi": 8,
+        "rbi": 9,
         "runs": 8,
-        "bb": 3,
-        "so": 4,
+        "bb": 5,
+        "so": 5,
         "sb": 1,
         "sf": 0,
-        "totalBases": 12
+        "totalBases": 13
       },
       "pitching": {
         "games": 3,
@@ -59,17 +59,17 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 86,
-        "hits": 52,
-        "hr": 1589,
-        "rbi": 40,
-        "avg": 71,
-        "w": 1588,
-        "sv": 1559,
-        "so": 91,
-        "era": 1122,
+        "rc": 56,
+        "hits": 44,
+        "hr": 1595,
+        "rbi": 35,
+        "avg": 65,
+        "w": 1587,
+        "sv": 1558,
+        "so": 96,
+        "era": 1124,
         "whip": 95,
-        "fip": 81
+        "fip": 77
       }
     },
     {
