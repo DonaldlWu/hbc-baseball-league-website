@@ -16,9 +16,9 @@
       "team": "實踐OB",
       "number": "18",
       "batting": {
-        "games": 2,
-        "pa": 5,
-        "ab": 5,
+        "games": 3,
+        "pa": 8,
+        "ab": 7,
         "hits": 4,
         "singles": 4,
         "doubles": 0,
@@ -26,8 +26,8 @@
         "hr": 0,
         "rbi": 1,
         "runs": 3,
-        "bb": 0,
-        "so": 1,
+        "bb": 1,
+        "so": 2,
         "sb": 0,
         "sf": 0,
         "totalBases": 4
@@ -59,16 +59,16 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 226,
-        "hits": 179,
-        "hr": 1196,
-        "rbi": 341,
-        "avg": 1124,
+        "rc": 228,
+        "hits": 186,
+        "hr": 1256,
+        "rbi": 367,
+        "avg": 1125,
         "w": 1502,
-        "sv": 1460,
+        "sv": 1461,
         "so": 1599,
-        "era": 1124,
-        "whip": 328,
+        "era": 1125,
+        "whip": 349,
         "fip": 0
       }
     },
