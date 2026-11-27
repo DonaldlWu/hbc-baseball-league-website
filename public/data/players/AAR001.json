@@ -16,21 +16,21 @@
       "team": "Aaron Prosecutor",
       "number": "5",
       "batting": {
-        "games": 7,
-        "pa": 33,
-        "ab": 25,
-        "hits": 10,
-        "singles": 7,
-        "doubles": 2,
+        "games": 8,
+        "pa": 37,
+        "ab": 29,
+        "hits": 12,
+        "singles": 8,
+        "doubles": 3,
         "triples": 0,
         "hr": 1,
-        "rbi": 10,
-        "runs": 14,
+        "rbi": 12,
+        "runs": 16,
         "bb": 7,
-        "so": 2,
+        "so": 3,
         "sb": 1,
         "sf": 1,
-        "totalBases": 15
+        "totalBases": 18
       },
       "pitching": {
         "games": 1,
@@ -59,17 +59,17 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 35,
-        "hits": 54,
-        "hr": 18,
-        "rbi": 18,
-        "avg": 40,
+        "rc": 25,
+        "hits": 35,
+        "hr": 19,
+        "rbi": 11,
+        "avg": 38,
         "w": 50,
-        "sv": 1565,
-        "so": 82,
-        "era": 1124,
-        "whip": 116,
-        "fip": 42
+        "sv": 1562,
+        "so": 83,
+        "era": 1125,
+        "whip": 115,
+        "fip": 44
       }
     }
   ]

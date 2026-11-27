@@ -16,21 +16,21 @@
       "team": "實踐OB",
       "number": "49",
       "batting": {
-        "games": 7,
-        "pa": 27,
-        "ab": 22,
-        "hits": 11,
-        "singles": 11,
+        "games": 8,
+        "pa": 32,
+        "ab": 24,
+        "hits": 13,
+        "singles": 12,
         "doubles": 0,
-        "triples": 0,
+        "triples": 1,
         "hr": 0,
-        "rbi": 7,
-        "runs": 8,
-        "bb": 5,
+        "rbi": 11,
+        "runs": 10,
+        "bb": 8,
         "so": 2,
         "sb": 1,
         "sf": 0,
-        "totalBases": 11
+        "totalBases": 15
       },
       "pitching": {
         "games": 4,
@@ -52,24 +52,24 @@
       "pitchingCalculated": {
         "era": 6.942857140873469,
         "whip": 2.999999999142857,
-        "fip": 4.48571543,
+        "fip": 4.485715431,
         "kPer9": 9.257142854497959,
         "bbPer9": 10.028571425706122,
         "hPer9": 16.971428566579593,
         "csPercentage": 1
       },
       "rankings": {
-        "rc": 52,
-        "hits": 35,
-        "hr": 1534,
-        "rbi": 60,
-        "avg": 15,
-        "w": 66,
+        "rc": 16,
+        "hits": 23,
+        "hr": 1562,
+        "rbi": 14,
+        "avg": 8,
+        "w": 67,
         "sv": 27,
-        "so": 28,
-        "era": 1124,
-        "whip": 45,
-        "fip": 51
+        "so": 32,
+        "era": 1125,
+        "whip": 42,
+        "fip": 52
       }
     },
     {

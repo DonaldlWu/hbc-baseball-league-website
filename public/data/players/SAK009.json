@@ -16,7 +16,7 @@
       "team": "櫻砲魂",
       "number": "20",
       "batting": {
-        "games": 3,
+        "games": 4,
         "pa": 9,
         "ab": 6,
         "hits": 1,
@@ -25,7 +25,7 @@
         "triples": 0,
         "hr": 0,
         "rbi": 1,
-        "runs": 1,
+        "runs": 2,
         "bb": 3,
         "so": 5,
         "sb": 0,
@@ -35,16 +35,16 @@
       "pitching": null,
       "pitchingCalculated": null,
       "rankings": {
-        "rc": 376,
-        "hits": 467,
-        "hr": 1276,
-        "rbi": 368,
-        "avg": 1124,
-        "w": 291,
+        "rc": 380,
+        "hits": 472,
+        "hr": 1271,
+        "rbi": 374,
+        "avg": 1125,
+        "w": 290,
         "sv": 251,
         "so": 420,
-        "era": 1124,
-        "whip": 1124,
+        "era": 1125,
+        "whip": 1125,
         "fip": 0
       }
     }
