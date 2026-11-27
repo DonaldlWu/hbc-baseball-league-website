@@ -19,14 +19,24 @@ export function weeklyRange(asOf) {
   return { from: start.toISOString().slice(0, 10), to: today, timezone: 'Asia/Taipei' };
 }
 
-export function buildPlan({ fbpostDir = DEFAULT_SOURCE, asOf, runId = randomUUID() } = {}) {
+export const DEFAULT_MAX_POSTS = 10;
+export const DEFAULT_MAX_SCROLLS = 8;
+
+export function buildPlan({ fbpostDir = DEFAULT_SOURCE, asOf, runId = randomUUID(),
+  maxPosts = DEFAULT_MAX_POSTS, maxScrolls = DEFAULT_MAX_SCROLLS } = {}) {
   const cwd = resolve(fbpostDir);
   const range = weeklyRange(asOf);
   const output = join(cwd, 'output', `hbc-weekly-${range.to}-${runId}.json`);
   return { cwd, range, output, args: [join(cwd, 'src/cli.js'), 'extract', '--channel', 'chrome',
     '--group', GROUP, '--from', range.from, '--to', range.to, '--timezone', range.timezone,
-    '--profile', join(cwd, '.local/profile'), '--max-posts', '2', '--max-scrolls', '3',
+    '--profile', join(cwd, '.local/profile'), '--max-posts', String(maxPosts), '--max-scrolls', String(maxScrolls),
     '--post-delay-ms', '5000', '--delay-ms', '5000', '--output', output] };
+}
+
+function budget(value, flag) {
+  if (value === undefined) return undefined;
+  if (!/^\d+$/.test(value) || Number(value) < 1) throw new Error(`${flag} 必須為正整數`);
+  return Number(value);
 }
 
 function isAuthor(post) {
@@ -51,13 +61,15 @@ export async function main(argv = process.argv.slice(2)) {
   const { values } = parseArgs({ args: argv, options: {
     'as-of': { type: 'string' }, 'fbpost-dir': { type: 'string' },
     kind: { type: 'string', default: 'report' }, input: { type: 'string' },
+    'max-posts': { type: 'string' }, 'max-scrolls': { type: 'string' },
     'dry-run': { type: 'boolean' }, help: { type: 'boolean' },
   } });
   if (values.help) {
-    console.log('抓取最近七個台北日曆日（含當天）的戰報或賽程候選。\n--kind report|schedule|all（預設 report）\n--input PATH 重用同社團、相同日期範圍的原始結果，不開瀏覽器\n--as-of YYYY-MM-DD 指定截止日\n--fbpost-dir PATH 指定本機 fbpost 專案\n--dry-run 只顯示計畫，不開瀏覽器或寫檔');
+    console.log(`抓取最近七個台北日曆日（含當天）的戰報或賽程候選。\n--kind report|schedule|all（預設 report）\n--input PATH 重用同社團、相同日期範圍的原始結果，不開瀏覽器\n--as-of YYYY-MM-DD 指定截止日\n--max-posts N 掃描卡片數上限（預設 ${DEFAULT_MAX_POSTS}）；目標更舊時調大或搭配 --as-of 回捲\n--max-scrolls N 捲動回合上限（預設 ${DEFAULT_MAX_SCROLLS}）\n--fbpost-dir PATH 指定本機 fbpost 專案\n--dry-run 只顯示計畫，不開瀏覽器或寫檔`);
     return;
   }
-  const plan = buildPlan({ fbpostDir: values['fbpost-dir'], asOf: values['as-of'] });
+  const plan = buildPlan({ fbpostDir: values['fbpost-dir'], asOf: values['as-of'],
+    maxPosts: budget(values['max-posts'], '--max-posts'), maxScrolls: budget(values['max-scrolls'], '--max-scrolls') });
   const kind = values.kind;
   if (!['report', 'schedule', 'all'].includes(kind)) throw new Error('--kind 必須為 report、schedule 或 all');
   const rawReport = values.input ? resolve(values.input) : plan.output;
