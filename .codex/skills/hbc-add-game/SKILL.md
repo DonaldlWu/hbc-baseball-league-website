@@ -53,11 +53,16 @@ Use this skill for「更新賽程」「更新本週賽程」or supplied schedule
 
 ### timeSlot
 
-- `08:xx` -> `上午`
-- `10:30`, `11:00`, `12:00` -> `中午`
-- `14:00`, `14:30` -> `下午`
+Map by the range the actual start time falls in. Project data already uses all four slots including `晚上`, so never mark a game as review-only just because its start time is absent from an older fixed list.
 
-Ignore non-game lines such as notes, empty lines, and standalone venue headings.
+- before `10:00` (e.g. `07:30`, `08:00`) -> `上午`
+- `10:00`–`12:59` -> `中午`
+- `13:00`–`17:59` -> `下午`
+- `18:00` or later -> `晚上`
+
+`13:00` sits on the 中午/下午 boundary; default to `下午` and leave only genuinely ambiguous cases for review.
+
+Ignore non-game lines such as notes, empty lines, standalone venue headings, and reserved-but-empty slots (for example `迎風A--晚上(18:00~21:00) 目前空場(備用)`, which has no `No.`/`VS`).
 
 ## Write Shapes
 

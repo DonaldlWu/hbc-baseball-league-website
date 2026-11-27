@@ -122,7 +122,7 @@ No.101 世新超乙組 VS 華江OB--中正A--中午(12:00~14:30)
 | gameNumber | 讀 `seasons/index.json` 確認賽季年度 + 場次號碼 |
 | homeTeam | VS 後的隊伍（主隊、後攻） |
 | awayTeam | VS 前的隊伍（客隊、先攻） |
-| timeSlot | 08:xx→上午 / 10:30~12:xx→中午 / 14:xx→下午 |
+| timeSlot | 依開始時間範圍：<10:00→上午 / 10:00~12:59→中午 / 13:00~17:59→下午 / ≥18:00→晚上 |
 | 無比賽備註 | 略過，不產生 game entry |
 
 新比賽預設：`status: "scheduled"`、`homeScore: null`、`awayScore: null`、`sheetId: ""`。
