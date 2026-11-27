@@ -10,7 +10,7 @@ node .codex/skills/hbc-update-game/scripts/fetch-weekly-reports.mjs --kind sched
 
 同時更新戰報和賽程用 `--kind all` 抓一次，分別讀取 reportPosts 和 schedulePosts。已取得同社團、相同七日範圍的原始 JSON 時，用 `--input PATH --as-of YYYY-MM-DD --kind schedule` 重用，不再連 Facebook。JSON 必須是 rawReport 指向的原始結果，不能是只剩戰報的篩選檔。
 
-預設僅抓取最近七個台北日曆日（含當天）發布的公告、最多兩個候選、逐篇等待五秒。不保證完整，達上限或零結果不自動重試。貼文可能是月賽程，應解析其中所有有明確日期的場次，包括未來日期；不以發文日期補缺少的比賽日期。作者只使用既定帳號 ID，不加入人名設定。
+預設僅抓取最近七個台北日曆日（含當天）發布的公告、最多處理 10 張卡片（`--max-posts`）、逐篇等待五秒。不保證完整，達上限或零結果不自動重試；目標公告較舊被推出範圍時，可調大 `--max-posts` 或用 `--as-of` 回捲視窗再抓一次。貼文可能是月賽程，應解析其中所有有明確日期的場次，包括未來日期；不以發文日期補缺少的比賽日期。作者只使用既定帳號 ID，不加入人名設定。
 
 ## 分析與本機更新
 

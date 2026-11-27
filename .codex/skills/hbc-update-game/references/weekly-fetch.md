@@ -18,7 +18,7 @@ node .codex/skills/hbc-update-game/scripts/fetch-weekly-reports.mjs
 
 日期為 Asia/Taipei 的最近七個日曆日、含當天。`--as-of YYYY-MM-DD` 指定截止日仍只抓七天；不是上一個週一至週日。先報告實際日期範圍。`--dry-run` 只輸出命令計畫，不抓取、不建立結果。
 
-每次只啟動一次 fbpost：最多處理兩個候選（含其他作者、已知或略過）、最多三輪、逐篇及捲動等待 5000ms。它限制的是操作數，不保證找完兩篇戰報或涵蓋整週。不要因零結果、post-limit 或 max-scrolls 自動增大預算、重跑或回補前週。尊重任何更新的使用者限制。
+每次只啟動一次 fbpost：預設最多處理 10 張卡片（`--max-posts`，含其他作者、已知或略過）、最多 8 輪捲動（`--max-scrolls`）、逐篇及捲動等待 5000ms。它限制的是操作數，不保證涵蓋整週。feed 由新到舊、日期範圍只在最後過濾、掃過 `--from` 不會提早停，所以較舊的目標可能被更新的貼文（例如當月賽程公告）推出預算範圍。遇到「已知某篇在 FB 上卻沒抓到」時，可明確提高 `--max-posts`，或用 `--as-of` 把七日視窗回捲到涵蓋該發文日，再啟動一次。但仍不要因單純零結果、post-limit 或 max-scrolls 就反覆重跑、無限加大預算或盲目回補前週；尊重任何更新的使用者限制。
 
 helper 執行前檢查 fbpost/output/*.state.json 的冷卻；不要搬移/刪除這些檔案來繞過。fbpost 原生保留本次 checkpoint、HTTP 429/403 與提示偵測。自訂 state 位置或外部工具記錄的冷卻不在 helper 掃描範圍，若已知另有冷卻，同樣先停止。不與 login 或使用相同 profile 的程序並行。
 

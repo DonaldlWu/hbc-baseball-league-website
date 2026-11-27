@@ -13,19 +13,31 @@ test('seven Taipei calendar days include today and cross years correctly', () =>
   assert.throws(() => weeklyRange('2026-2-3'));
 });
 
-test('fetch plan fixes group, existing local profile, two-candidate cap and pacing', () => {
+test('fetch plan fixes group, existing local profile, default budget and pacing', () => {
   const plan = buildPlan({ fbpostDir: '/private/tmp/source with spaces', asOf: '2026-11-09', runId: 'test' });
   assert.equal(plan.cwd, '/private/tmp/source with spaces');
   const arg = name => plan.args[plan.args.indexOf(name) + 1];
   assert.equal(arg('--from'), '2026-11-03');
   assert.equal(arg('--to'), '2026-11-09');
-  assert.equal(arg('--max-posts'), '2');
+  assert.equal(arg('--max-posts'), '10');
   assert.equal(arg('--post-delay-ms'), '5000');
-  assert.equal(arg('--max-scrolls'), '3');
+  assert.equal(arg('--max-scrolls'), '8');
   assert.equal(arg('--group'), 'https://www.facebook.com/groups/1572865402911021/');
   assert.equal(arg('--profile'), '/private/tmp/source with spaces/.local/profile');
   assert.equal(plan.args.includes('--resume'), false);
   assert.match(arg('--output'), /\/output\/hbc-weekly-2026-11-09-test.json$/);
+});
+
+test('plan budget is overridable and validated', () => {
+  const plan = buildPlan({ asOf: '2026-11-09', maxPosts: 25, maxScrolls: 15 });
+  const arg = name => plan.args[plan.args.indexOf(name) + 1];
+  assert.equal(arg('--max-posts'), '25');
+  assert.equal(arg('--max-scrolls'), '15');
+  for (const bad of ['0', '-1', 'abc', '1.5']) {
+    const result = spawnSync(process.execPath, [new URL('./fetch-weekly-reports.mjs', import.meta.url).pathname, '--as-of', '2026-11-09', `--max-posts=${bad}`, '--dry-run'], { encoding: 'utf8' });
+    assert.equal(result.status, 1, `expected rejection for ${bad}`);
+    assert.match(result.stderr, /--max-posts 必須為正整數/);
+  }
 });
 
 async function fakeSource(t) {
