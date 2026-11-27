@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-28",
   "calendarRange": {
     "start": "2026-02",
     "end": "2027-02"
@@ -11,11 +11,11 @@
       {
         "teamId": "ARP",
         "teamName": "Aaron Prosecutor",
-        "wins": 11,
+        "wins": 12,
         "losses": 2,
         "draws": 0,
-        "runsScored": 11.769,
-        "runsAllowed": 4.692
+        "runsScored": 11.714,
+        "runsAllowed": 4.786
       },
       {
         "teamId": "ROO",
@@ -27,6 +27,15 @@
         "runsAllowed": 4.2
       },
       {
+        "teamId": "SCO",
+        "teamName": "實踐OB",
+        "wins": 9,
+        "losses": 1,
+        "draws": 0,
+        "runsScored": 13.5,
+        "runsAllowed": 6.5
+      },
+      {
         "teamId": "EAG",
         "teamName": "火把老鷹",
         "wins": 9,
@@ -36,22 +45,13 @@
         "runsAllowed": 7.417
       },
       {
-        "teamId": "SCO",
-        "teamName": "實踐OB",
-        "wins": 8,
-        "losses": 1,
-        "draws": 0,
-        "runsScored": 13.444,
-        "runsAllowed": 6.111
-      },
-      {
         "teamId": "HUA",
         "teamName": "華江OB",
         "wins": 8,
-        "losses": 0,
+        "losses": 1,
         "draws": 0,
-        "runsScored": 12.75,
-        "runsAllowed": 1.625
+        "runsScored": 12.444,
+        "runsAllowed": 3.0
       },
       {
         "teamId": "GEO",
@@ -66,10 +66,10 @@
         "teamId": "PHE",
         "teamName": "飛尼克斯",
         "wins": 7,
-        "losses": 3,
+        "losses": 4,
         "draws": 0,
-        "runsScored": 12.5,
-        "runsAllowed": 7.9
+        "runsScored": 11.909,
+        "runsAllowed": 9.636
       },
       {
         "teamId": "ACE",
@@ -117,6 +117,24 @@
         "runsAllowed": 8.3
       },
       {
+        "teamId": "SAK",
+        "teamName": "櫻砲魂",
+        "wins": 4,
+        "losses": 8,
+        "draws": 2,
+        "runsScored": 5.286,
+        "runsAllowed": 11.786
+      },
+      {
+        "teamId": "YCT",
+        "teamName": "永春TB",
+        "wins": 4,
+        "losses": 2,
+        "draws": 1,
+        "runsScored": 9.857,
+        "runsAllowed": 7.0
+      },
+      {
         "teamId": "SWD",
         "teamName": "甜心暴龍",
         "wins": 4,
@@ -126,31 +144,13 @@
         "runsAllowed": 7.571
       },
       {
-        "teamId": "SAK",
-        "teamName": "櫻砲魂",
-        "wins": 4,
-        "losses": 8,
-        "draws": 1,
-        "runsScored": 5.154,
-        "runsAllowed": 12.154
-      },
-      {
-        "teamId": "YCT",
-        "teamName": "永春TB",
-        "wins": 4,
-        "losses": 2,
-        "draws": 0,
-        "runsScored": 10.333,
-        "runsAllowed": 7.0
-      },
-      {
         "teamId": "TRO",
         "teamName": "楚奧特",
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "draws": 0,
-        "runsScored": 9.0,
-        "runsAllowed": 10.6
+        "runsScored": 8.727,
+        "runsAllowed": 10.636
       },
       {
         "teamId": "HOL",
@@ -164,11 +164,11 @@
       {
         "teamId": "NTE",
         "teamName": "台大經濟OB",
-        "wins": 2,
+        "wins": 3,
         "losses": 10,
         "draws": 0,
-        "runsScored": 8.0,
-        "runsAllowed": 10.25
+        "runsScored": 9.462,
+        "runsAllowed": 9.923
       },
       {
         "teamId": "SHA",
@@ -2252,10 +2252,10 @@
       "timeSlot": "中午",
       "startTime": "12:00",
       "endTime": "14:30",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 7,
+      "awayScore": 7,
+      "sheetId": "17vW0BngcY5Kj4aBUBY0qnd-tZCh15O6pE9CCtZb6_Mw"
     },
     "2026180": {
       "date": "2026-11-21",
@@ -2265,10 +2265,10 @@
       "timeSlot": "下午",
       "startTime": "14:30",
       "endTime": "17:00",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 11,
+      "awayScore": 6,
+      "sheetId": "172pmhnjDirlOatzJdd0qVhe5QXb-2QUs2H0NXhp1DAU"
     },
     "2026136": {
       "date": "2026-11-21",
@@ -2278,10 +2278,10 @@
       "timeSlot": "晚上",
       "startTime": "18:00",
       "endTime": "21:00",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 27,
+      "awayScore": 6,
+      "sheetId": "14XwpKUQwzdKiMnSCV_bGav5C4slgfjxasZxPd34FNS4"
     },
     "2026170": {
       "date": "2026-11-21",
@@ -2291,10 +2291,10 @@
       "timeSlot": "晚上",
       "startTime": "18:00",
       "endTime": "21:00",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 10,
+      "awayScore": 14,
+      "sheetId": "14OCq6eWJvBInoXnjvugzPWIj-OZHZeiJYjxm3EGrBUI"
     },
     "2026133": {
       "date": "2026-11-28",
