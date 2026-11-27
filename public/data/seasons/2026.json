@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-27",
   "calendarRange": {
     "start": "2026-02",
     "end": "2027-02"
@@ -311,7 +311,16 @@
       "homeScore": null,
       "awayScore": null,
       "sheetId": "",
-      "note": "2026新球季"
+      "note": "2026新球季",
+      "rescheduledDates": [
+        {
+          "date": "2026-12-12",
+          "venue": "柑園B",
+          "timeSlot": "中午",
+          "startTime": "12:30",
+          "endTime": "15:00"
+        }
+      ]
     },
     "202639": {
       "date": "2026-03-28",
@@ -1040,13 +1049,13 @@
       "sheetId": ""
     },
     "2026045": {
-      "date": "2026-07-26",
+      "date": "2026-12-26",
       "homeTeam": "政大Mechanics",
       "awayTeam": "莫拉克",
-      "venue": "百齡E",
-      "timeSlot": "晚上",
-      "startTime": "18:30",
-      "endTime": "21:30",
+      "venue": "三鶯A",
+      "timeSlot": "中午",
+      "startTime": "10:00",
+      "endTime": "12:30",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
@@ -1469,7 +1478,16 @@
       "status": "rain",
       "homeScore": null,
       "awayScore": null,
-      "sheetId": ""
+      "sheetId": "",
+      "rescheduledDates": [
+        {
+          "date": "2026-12-26",
+          "venue": "三鶯A",
+          "timeSlot": "上午",
+          "startTime": "07:30",
+          "endTime": "10:00"
+        }
+      ]
     },
     "2026120": {
       "date": "2026-09-05",
@@ -1985,7 +2003,16 @@
       "status": "rain",
       "homeScore": null,
       "awayScore": null,
-      "sheetId": ""
+      "sheetId": "",
+      "rescheduledDates": [
+        {
+          "date": "2026-12-12",
+          "venue": "社子B",
+          "timeSlot": "晚上",
+          "startTime": "18:00",
+          "endTime": "21:00"
+        }
+      ]
     },
     "2026151": {
       "date": "2026-10-24",
@@ -2076,7 +2103,16 @@
       "status": "rain",
       "homeScore": null,
       "awayScore": null,
-      "sheetId": ""
+      "sheetId": "",
+      "rescheduledDates": [
+        {
+          "date": "2026-12-25",
+          "venue": "中正A",
+          "timeSlot": "下午",
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      ]
     },
     "2026010": {
       "date": "2026-10-26",
@@ -2307,6 +2343,201 @@
       "timeSlot": "上午",
       "startTime": "08:00",
       "endTime": "10:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026165": {
+      "date": "2026-12-05",
+      "homeTeam": "莫拉克",
+      "awayTeam": "ACES",
+      "venue": "中正A",
+      "timeSlot": "中午",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026017": {
+      "date": "2026-12-05",
+      "homeTeam": "永春TB",
+      "awayTeam": "台大經濟OB",
+      "venue": "中正A",
+      "timeSlot": "下午",
+      "startTime": "14:30",
+      "endTime": "17:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026193": {
+      "date": "2026-12-12",
+      "homeTeam": "MIRACLE",
+      "awayTeam": "十號馬",
+      "venue": "中正A",
+      "timeSlot": "中午",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026210": {
+      "date": "2026-12-12",
+      "homeTeam": "少林棒球隊",
+      "awayTeam": "政大Mechanics",
+      "venue": "中正A",
+      "timeSlot": "下午",
+      "startTime": "14:30",
+      "endTime": "17:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026148": {
+      "date": "2026-12-12",
+      "homeTeam": "木柵OB",
+      "awayTeam": "實踐OB",
+      "venue": "迎風A",
+      "timeSlot": "晚上",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026025": {
+      "date": "2026-12-12",
+      "homeTeam": "陽明OB",
+      "awayTeam": "逆轉星球",
+      "venue": "柑園B",
+      "timeSlot": "下午",
+      "startTime": "15:00",
+      "endTime": "17:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026197": {
+      "date": "2026-12-19",
+      "homeTeam": "HOLYBAT",
+      "awayTeam": "Line Drive",
+      "venue": "中正A",
+      "timeSlot": "中午",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026104": {
+      "date": "2026-12-19",
+      "homeTeam": "甜心暴龍",
+      "awayTeam": "華江OB",
+      "venue": "中正A",
+      "timeSlot": "下午",
+      "startTime": "14:30",
+      "endTime": "17:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026013": {
+      "date": "2026-12-25",
+      "homeTeam": "MIRACLE",
+      "awayTeam": "甜心暴龍",
+      "venue": "中正A",
+      "timeSlot": "上午",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026003": {
+      "date": "2026-12-25",
+      "homeTeam": "十號馬",
+      "awayTeam": "ACES",
+      "venue": "中正A",
+      "timeSlot": "中午",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026035": {
+      "date": "2026-12-26",
+      "homeTeam": "HOLYBAT",
+      "awayTeam": "實踐OB",
+      "venue": "中正A",
+      "timeSlot": "上午",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026053": {
+      "date": "2026-12-26",
+      "homeTeam": "陽明OB",
+      "awayTeam": "Line Drive",
+      "venue": "中正A",
+      "timeSlot": "中午",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026222": {
+      "date": "2026-12-26",
+      "homeTeam": "飛尼克斯",
+      "awayTeam": "木柵OB",
+      "venue": "中正A",
+      "timeSlot": "下午",
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026135": {
+      "date": "2026-12-26",
+      "homeTeam": "楚奧特",
+      "awayTeam": "永春TB",
+      "venue": "三鶯B",
+      "timeSlot": "中午",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "sheetId": ""
+    },
+    "2026047": {
+      "date": "2026-12-26",
+      "homeTeam": "少林棒球隊",
+      "awayTeam": "櫻砲魂",
+      "venue": "三鶯B",
+      "timeSlot": "下午",
+      "startTime": "14:30",
+      "endTime": "17:00",
       "status": "scheduled",
       "homeScore": null,
       "awayScore": null,
