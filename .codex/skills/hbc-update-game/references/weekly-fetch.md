@@ -22,7 +22,7 @@ node .codex/skills/hbc-update-game/scripts/fetch-weekly-reports.mjs
 
 helper 執行前檢查 fbpost/output/*.state.json 的冷卻；不要搬移/刪除這些檔案來繞過。fbpost 原生保留本次 checkpoint、HTTP 429/403 與提示偵測。自訂 state 位置或外部工具記錄的冷卻不在 helper 掃描範圍，若已知另有冷卻，同樣先停止。不與 login 或使用相同 profile 的程序並行。
 
-瀏覽器 sandbox 限制需依執行環境申請相應權限，不能把瀏覽器啟動失敗當成無戰報。登入失效時提示使用者於 fbpost 更新登入後再執行；不自動循環重試。
+瀏覽器 sandbox 限制需依執行環境申請相應權限，不能把瀏覽器啟動失敗當成無戰報。登入失效（`login-required`）時提示使用者於 fbpost 重新登入後再執行；不自動循環重試。helper 抓取固定用系統 Chrome（`--channel chrome`），但 `npm run login` 預設開 Playwright Chromium，兩者 session 不互通；因此登入時必須對應相同 channel，提示使用者執行 `npm run login -- --channel chrome`，否則 extract 仍會回報 `login-required`。
 
 helper 最後輸出 selectedPath，原始及篩選 JSON 留在 fbpost/output/，不要複製私人全文到網站 public/ 或提交 Git。讀取 selectedPath 的 posts、unresolved 及 scan。post-limit/stalled/max-scrolls 都不代表週內完整；零候選回報「本次未取得可用戰報」，不是「本週沒有戰報」。任何非零退出不繼續自動寫入；保留結果與停止原因。
 
