@@ -2,15 +2,53 @@
   "id": "YAN035",
   "code": "YAN035",
   "name": "黃冠智",
-  "photo": "",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczMxbqXiUCpQa7sy5NFzA4_RptaQsPFjFa6jbJGeusyojfDSgcP4rb_gWtP5-WPtUv8GyDfrLxDms39iulrUMt_mgt1g-ExGLh2ln5se5rEOoU671NTYD40NirrmmO1KaZI5o5NgfDBi3jl_iXS4br60=w189-h233",
   "career": {
     "debut": 2014,
     "teams": [
+      "莫拉克",
       "陽明OB"
     ],
-    "totalSeasons": 7
+    "totalSeasons": 8
   },
   "seasons": [
+    {
+      "year": 2026,
+      "team": "莫拉克",
+      "number": "104",
+      "batting": {
+        "games": 1,
+        "pa": 4,
+        "ab": 3,
+        "hits": 1,
+        "singles": 1,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 1,
+        "runs": 1,
+        "bb": 1,
+        "so": 1,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 1
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 433,
+        "hits": 439,
+        "hr": 1118,
+        "rbi": 343,
+        "avg": 1133,
+        "w": 855,
+        "sv": 815,
+        "so": 992,
+        "era": 1133,
+        "whip": 1133,
+        "fip": 0
+      }
+    },
     {
       "year": 2020,
       "team": "陽明OB",

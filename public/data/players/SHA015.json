@@ -16,21 +16,21 @@
       "team": "少林棒球隊",
       "number": "19",
       "batting": {
-        "games": 7,
-        "pa": 10,
-        "ab": 10,
-        "hits": 2,
-        "singles": 2,
+        "games": 8,
+        "pa": 13,
+        "ab": 12,
+        "hits": 3,
+        "singles": 3,
         "doubles": 0,
         "triples": 0,
         "hr": 0,
-        "rbi": 3,
+        "rbi": 4,
         "runs": 1,
-        "bb": 0,
+        "bb": 1,
         "so": 3,
         "sb": 0,
         "sf": 0,
-        "totalBases": 2
+        "totalBases": 3
       },
       "pitching": {
         "games": 4,
@@ -52,24 +52,24 @@
       "pitchingCalculated": {
         "era": 11.812500000738282,
         "whip": 5.812500000363282,
-        "fip": 9.950001551,
+        "fip": null,
         "kPer9": 5.0625000003164065,
         "bbPer9": 23.625000001476565,
         "hPer9": 28.68750000179297,
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 490,
-        "hits": 356,
-        "hr": 1313,
-        "rbi": 195,
-        "avg": 1125,
-        "w": 1582,
-        "sv": 1551,
-        "so": 135,
-        "era": 1125,
-        "whip": 220,
-        "fip": 88
+        "rc": 381,
+        "hits": 287,
+        "hr": 1364,
+        "rbi": 161,
+        "avg": 1133,
+        "w": 1581,
+        "sv": 1550,
+        "so": 142,
+        "era": 1133,
+        "whip": 221,
+        "fip": 0
       }
     },
     {

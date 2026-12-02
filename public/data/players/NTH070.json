@@ -1,0 +1,52 @@
+{
+  "id": "NTH070",
+  "code": "NTH070",
+  "name": "郭柏言",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczMP3x3VycW-qDxe8WCEjH7iIe48lT7ZcyTdpcOjsyMwaRhmjjUP_EJUvv3fDRezSLZQqtRA6Xv--eRsFnEF_EGEr_AMsPzh6q8Pl6p9ctHC3nMINx1LDvIvlchrVQBDq38-YCENBlmOMxUI2zxMdRwGHA=w507-h546",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "台大醫學院棒"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "台大醫學院棒",
+      "number": "35",
+      "batting": {
+        "games": 1,
+        "pa": 5,
+        "ab": 5,
+        "hits": 2,
+        "singles": 2,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 3,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 2
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 408,
+        "hits": 347,
+        "hr": 1180,
+        "rbi": 1536,
+        "avg": 1133,
+        "w": 912,
+        "sv": 872,
+        "so": 1049,
+        "era": 1133,
+        "whip": 1133,
+        "fip": 0
+      }
+    }
+  ]
+}

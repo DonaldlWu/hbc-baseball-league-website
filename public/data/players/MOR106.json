@@ -1,0 +1,76 @@
+{
+  "id": "MOR106",
+  "code": "MOR106",
+  "name": "鍾善宇",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczPbHpQLkvOF7Y41Ao8iMPuJAYzUn18yXTwf-6sPq8w5imJxyc8CgR3u0FAvN5HgLc49SdKjaAuHefrJlmh3zNKGpYhLPLcdi_ezDjx-PT2u9i99pPbLCvzsVq-s_2gjBd4ZUG6jvHG9UtdbLPKRcWSO=w163-h203",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "莫拉克"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "莫拉克",
+      "number": "103",
+      "batting": {
+        "games": 1,
+        "pa": 1,
+        "ab": 1,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 1,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": {
+        "games": 1,
+        "ip": 3,
+        "bf": 20,
+        "so": 3,
+        "bb": 3,
+        "h": 8,
+        "hr": 0,
+        "r": 7,
+        "er": 4,
+        "w": 0,
+        "l": 0,
+        "sv": 0,
+        "hld": 0,
+        "cs": 0,
+        "csAttempts": 0
+      },
+      "pitchingCalculated": {
+        "era": 12,
+        "whip": 3.6666666666666665,
+        "fip": null,
+        "kPer9": 9,
+        "bbPer9": 9,
+        "hPer9": 24,
+        "csPercentage": 0
+      },
+      "rankings": {
+        "rc": 1078,
+        "hits": 1513,
+        "hr": 1028,
+        "rbi": 1433,
+        "avg": 1133,
+        "w": 1546,
+        "sv": 1505,
+        "so": 135,
+        "era": 1133,
+        "whip": 602,
+        "fip": 0
+      }
+    }
+  ]
+}
