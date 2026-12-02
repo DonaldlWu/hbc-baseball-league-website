@@ -16,9 +16,9 @@
       "team": "陽明OB",
       "number": "33",
       "batting": {
-        "games": 3,
-        "pa": 6,
-        "ab": 6,
+        "games": 4,
+        "pa": 9,
+        "ab": 8,
         "hits": 0,
         "singles": 0,
         "doubles": 0,
@@ -26,8 +26,8 @@
         "hr": 0,
         "rbi": 0,
         "runs": 2,
-        "bb": 0,
-        "so": 3,
+        "bb": 1,
+        "so": 5,
         "sb": 0,
         "sf": 0,
         "totalBases": 0
@@ -59,16 +59,16 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 1122,
-        "hits": 1593,
-        "hr": 1214,
-        "rbi": 1551,
-        "avg": 1125,
-        "w": 1504,
-        "sv": 1463,
-        "so": 150,
-        "era": 1125,
-        "whip": 368,
+        "rc": 1128,
+        "hits": 1601,
+        "hr": 1279,
+        "rbi": 1579,
+        "avg": 1133,
+        "w": 1496,
+        "sv": 1454,
+        "so": 158,
+        "era": 1133,
+        "whip": 369,
         "fip": 0
       }
     }

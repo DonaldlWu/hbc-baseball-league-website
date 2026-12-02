@@ -2,15 +2,53 @@
   "id": "NTP001",
   "code": "NTP001",
   "name": "郭正昕",
-  "photo": "",
+  "photo": "https://lh3.googleusercontent.com/T9lO1x94T09b_O9WWynURt2WQBkv1UJotWAqFVtnlm6_e0hSP0-Sv2sLwXBeLjJaQUaUe9ZCRqGNn3wB46yN5lus4Comqii3SKvOvrvRhMFytrItRQ8ooqQF97jTk4b-SvC9PQCRXPHKuykCf0jiwpPyfGSrzD0fnp5qThDfnE73wgEgf7B040-KNH52DenuChnjOBS1EuSRmkbTL-QzJ49VDBuALGCMsU4KRJAspa1lqRDYBPMX6sgPJJjS38978KL56LXz9b1i5EX-_FRr41ueIBBotql-pQ5Ht92dUwdqPsUtTxaKpKRWrL_HQJ1qTP75ve2CG-pjif5UG5DLmTjRB0a_UwrKKkQndprnAevWLpieyIrwnVutBT5IKhhohZ2vAi4B29bQBJsUeyUvPoxq17Egutc2arTVrXA4nBF4Eni9r_pBjoXrlLcu0vicdJu6_0z17ospfox3_tN4kY9dacrYYbxDcmlzd6hoLzWMgOl9WIiIOChE0UeKTiKdzANLXElzm5ZVOqMGDgXiMHbIB-C1M1GBjnEjPBiFtn-GDEZ7F-HzFU0g3qvKBhHcq-bC9LZUo39LNo3WIQdtzLa7qhK36cWxcHBt11ufw1s5C859_0uvvU0K03AxiN78sAdGWVcVIZlGfkYUNvdS3rhR6NnaBoxuB8bHUk-jCYjWkwigPKP_PosC_LkuMSU1I9aeoL__vQ=w310-h335-no",
   "career": {
     "debut": 2019,
     "teams": [
+      "木柵OB",
       "台北大學"
     ],
-    "totalSeasons": 2
+    "totalSeasons": 3
   },
   "seasons": [
+    {
+      "year": 2026,
+      "team": "木柵OB",
+      "number": "51",
+      "batting": {
+        "games": 1,
+        "pa": 3,
+        "ab": 3,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 1107,
+        "hits": 1551,
+        "hr": 1100,
+        "rbi": 1487,
+        "avg": 1133,
+        "w": 282,
+        "sv": 242,
+        "so": 419,
+        "era": 1133,
+        "whip": 1133,
+        "fip": 0
+      }
+    },
     {
       "year": 2020,
       "team": "台北大學",

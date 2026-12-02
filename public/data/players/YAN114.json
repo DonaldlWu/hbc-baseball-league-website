@@ -1,0 +1,52 @@
+{
+  "id": "YAN114",
+  "code": "YAN114",
+  "name": "王焯葰",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczNV2S6p53wa80BmpsDS79hFmsBy63We--IqI05wX1PbLB5emMBIxGIicSuTkXJFmdUjz1mXi0SwsQC-Vl0MNgBmvme4iTARCk9QuSQQTI0irws75wel3muaV9Frf5ls9Xq2vXev8ibokBrv1x8eucMr=w711-h911",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "陽明OB"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "陽明OB",
+      "number": "4",
+      "batting": {
+        "games": 1,
+        "pa": 2,
+        "ab": 1,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 1,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 516,
+        "hits": 1525,
+        "hr": 1043,
+        "rbi": 1444,
+        "avg": 1133,
+        "w": 557,
+        "sv": 517,
+        "so": 694,
+        "era": 1133,
+        "whip": 1133,
+        "fip": 0
+      }
+    }
+  ]
+}
