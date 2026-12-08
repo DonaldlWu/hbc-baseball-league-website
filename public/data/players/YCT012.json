@@ -16,21 +16,21 @@
       "team": "永春TB",
       "number": "1",
       "batting": {
-        "games": 2,
-        "pa": 9,
-        "ab": 8,
-        "hits": 1,
-        "singles": 1,
+        "games": 3,
+        "pa": 13,
+        "ab": 11,
+        "hits": 2,
+        "singles": 2,
         "doubles": 0,
         "triples": 0,
         "hr": 0,
-        "rbi": 3,
+        "rbi": 5,
         "runs": 0,
-        "bb": 1,
+        "bb": 2,
         "so": 0,
         "sb": 0,
         "sf": 0,
-        "totalBases": 1
+        "totalBases": 2
       },
       "pitching": {
         "games": 1,
@@ -59,15 +59,15 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 528,
-        "hits": 488,
-        "hr": 1274,
-        "rbi": 203,
-        "avg": 1133,
-        "w": 1468,
-        "sv": 1428,
+        "rc": 409,
+        "hits": 388,
+        "hr": 1353,
+        "rbi": 129,
+        "avg": 1135,
+        "w": 1466,
+        "sv": 1425,
         "so": 1595,
-        "era": 1133,
+        "era": 1135,
         "whip": 75,
         "fip": 0
       }

@@ -1,0 +1,52 @@
+{
+  "id": "NTE125",
+  "code": "NTE125",
+  "name": "楊宸灝",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczPdJbcUGguhKicUGil68XiBsfE9W4bWlBiZAvbMoASN-kV9GS21OwKPd6r5ld6ELDBnl7ySnDLmMQejKb0LAcEnhvG-3NwmoLGa5X1TgEhIhMx-ghqQTWOYibr58pYeP9BNf1W6-e-8xKkoghKGOlT06Q=w545-h712",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "台大經濟OB"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "台大經濟OB",
+      "number": "88",
+      "batting": {
+        "games": 1,
+        "pa": 0,
+        "ab": 0,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 827,
+        "hits": 716,
+        "hr": 227,
+        "rbi": 636,
+        "avg": 1135,
+        "w": 436,
+        "sv": 395,
+        "so": 575,
+        "era": 1135,
+        "whip": 1135,
+        "fip": 0
+      }
+    }
+  ]
+}
