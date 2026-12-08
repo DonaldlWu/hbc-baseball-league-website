@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-08",
   "calendarRange": {
     "start": "2026-02",
     "end": "2027-02"
@@ -72,6 +72,15 @@
         "runsAllowed": 9.636
       },
       {
+        "teamId": "ACE",
+        "teamName": "ACES",
+        "wins": 7,
+        "losses": 4,
+        "draws": 0,
+        "runsScored": 11.364,
+        "runsAllowed": 5.182
+      },
+      {
         "teamId": "YAN",
         "teamName": "陽明OB",
         "wins": 7,
@@ -90,13 +99,13 @@
         "runsAllowed": 6.818
       },
       {
-        "teamId": "ACE",
-        "teamName": "ACES",
-        "wins": 6,
-        "losses": 4,
-        "draws": 0,
-        "runsScored": 11.2,
-        "runsAllowed": 5.4
+        "teamId": "YCT",
+        "teamName": "永春TB",
+        "wins": 5,
+        "losses": 3,
+        "draws": 1,
+        "runsScored": 9.778,
+        "runsAllowed": 6.333
       },
       {
         "teamId": "SWD",
@@ -144,15 +153,6 @@
         "runsAllowed": 11.786
       },
       {
-        "teamId": "YCT",
-        "teamName": "永春TB",
-        "wins": 4,
-        "losses": 3,
-        "draws": 1,
-        "runsScored": 9.25,
-        "runsAllowed": 7.0
-      },
-      {
         "teamId": "HOL",
         "teamName": "HOLYBAT",
         "wins": 3,
@@ -165,10 +165,10 @@
         "teamId": "NTE",
         "teamName": "台大經濟OB",
         "wins": 3,
-        "losses": 10,
+        "losses": 11,
         "draws": 0,
-        "runsScored": 9.462,
-        "runsAllowed": 9.923
+        "runsScored": 8.857,
+        "runsAllowed": 10.214
       },
       {
         "teamId": "SHA",
@@ -210,10 +210,10 @@
         "teamId": "MOR",
         "teamName": "莫拉克",
         "wins": 0,
-        "losses": 9,
+        "losses": 10,
         "draws": 1,
-        "runsScored": 5.1,
-        "runsAllowed": 13.3
+        "runsScored": 4.909,
+        "runsAllowed": 13.273
       }
     ],
     "adjustments": [
@@ -2356,10 +2356,10 @@
       "timeSlot": "中午",
       "startTime": "12:00",
       "endTime": "14:30",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 13,
+      "sheetId": "1fJbnu_GaDp9bUIJ8rUIl7zhrDHuygWu7I2HkCTrTO3A"
     },
     "2026017": {
       "date": "2026-12-05",
@@ -2369,10 +2369,10 @@
       "timeSlot": "下午",
       "startTime": "14:30",
       "endTime": "17:00",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 14,
+      "awayScore": 1,
+      "sheetId": "1-wXI0cJqm8T2kmJLyq-Ot8unIRIk2YT4eWU2WU5GBM8"
     },
     "2026193": {
       "date": "2026-12-12",

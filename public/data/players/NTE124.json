@@ -14,11 +14,11 @@
     {
       "year": 2026,
       "team": "台大經濟OB",
-      "number": "105",
+      "number": "55",
       "batting": {
-        "games": 2,
-        "pa": 3,
-        "ab": 2,
+        "games": 3,
+        "pa": 4,
+        "ab": 3,
         "hits": 0,
         "singles": 0,
         "doubles": 0,
@@ -27,7 +27,7 @@
         "rbi": 0,
         "runs": 1,
         "bb": 1,
-        "so": 1,
+        "so": 2,
         "sb": 0,
         "sf": 0,
         "totalBases": 0
@@ -35,16 +35,16 @@
       "pitching": null,
       "pitchingCalculated": null,
       "rankings": {
-        "rc": 537,
-        "hits": 1546,
-        "hr": 1076,
-        "rbi": 1468,
-        "avg": 1133,
-        "w": 433,
-        "sv": 393,
-        "so": 570,
-        "era": 1133,
-        "whip": 1133,
+        "rc": 1049,
+        "hits": 1561,
+        "hr": 1122,
+        "rbi": 1499,
+        "avg": 1135,
+        "w": 443,
+        "sv": 402,
+        "so": 582,
+        "era": 1135,
+        "whip": 1135,
         "fip": 0
       }
     }

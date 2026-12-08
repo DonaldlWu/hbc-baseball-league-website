@@ -1,0 +1,52 @@
+{
+  "id": "MOR107",
+  "code": "MOR107",
+  "name": "洪守澤",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczP1vKPO2JeydlSBsPhXwfDpVs-SvIkrtXpj6ThoK0HL1r9z3WoGjKh2jotSrGMV6Ia8-p3SocIUKtDz7_hkJhMZ6_v7mM7aBAHbhkrNUt-OpBZ1mfV6WWVOGZoxTK4bwky188uJfaj2ysnCPX7dTf6H=w602-h1303",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "莫拉克"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "莫拉克",
+      "number": "103",
+      "batting": {
+        "games": 1,
+        "pa": 3,
+        "ab": 3,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 1,
+        "bb": 0,
+        "so": 2,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 1116,
+        "hits": 1546,
+        "hr": 1091,
+        "rbi": 1480,
+        "avg": 1135,
+        "w": 860,
+        "sv": 819,
+        "so": 999,
+        "era": 1135,
+        "whip": 1135,
+        "fip": 0
+      }
+    }
+  ]
+}
