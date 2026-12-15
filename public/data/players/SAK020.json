@@ -16,21 +16,21 @@
       "team": "櫻砲魂",
       "number": "13",
       "batting": {
-        "games": 12,
-        "pa": 39,
-        "ab": 36,
-        "hits": 13,
+        "games": 13,
+        "pa": 44,
+        "ab": 40,
+        "hits": 14,
         "singles": 7,
-        "doubles": 5,
+        "doubles": 6,
         "triples": 0,
         "hr": 1,
-        "rbi": 4,
-        "runs": 13,
-        "bb": 2,
+        "rbi": 5,
+        "runs": 16,
+        "bb": 3,
         "so": 8,
         "sb": 0,
         "sf": 1,
-        "totalBases": 21
+        "totalBases": 23
       },
       "pitching": {
         "games": 4,
@@ -59,16 +59,16 @@
         "csPercentage": 0
       },
       "rankings": {
-        "rc": 61,
-        "hits": 32,
-        "hr": 21,
-        "rbi": 190,
+        "rc": 52,
+        "hits": 28,
+        "hr": 25,
+        "rbi": 157,
         "avg": 64,
-        "w": 1548,
-        "sv": 1507,
+        "w": 1547,
+        "sv": 1505,
         "so": 94,
-        "era": 1135,
-        "whip": 263,
+        "era": 1140,
+        "whip": 264,
         "fip": 0
       }
     }

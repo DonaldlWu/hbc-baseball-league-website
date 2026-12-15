@@ -1,0 +1,52 @@
+{
+  "id": "EAG154",
+  "code": "EAG154",
+  "name": "黃千祐",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczOgC19ukqAtJeHLkYYO42VsbUEgjOdj62zztBKttMtze0upYIaCrfZ6OFVJ7lkR58QEAh_zSey-mgvAMXmCfS4IzRJMBoDyS9JJgknw9dHd8zYJ-xS6mucBSNEvDoGa0aQDSacqK_B_zj-t0uFFVds=w489-h869",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "火把老鷹"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "火把老鷹",
+      "number": "101",
+      "batting": {
+        "games": 1,
+        "pa": 3,
+        "ab": 3,
+        "hits": 1,
+        "singles": 1,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 1
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 498,
+        "hits": 447,
+        "hr": 1091,
+        "rbi": 1487,
+        "avg": 1140,
+        "w": 466,
+        "sv": 427,
+        "so": 608,
+        "era": 1140,
+        "whip": 1140,
+        "fip": 0
+      }
+    }
+  ]
+}

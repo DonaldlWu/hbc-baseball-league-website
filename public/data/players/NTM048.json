@@ -8,13 +8,13 @@
     "teams": [
       "政大Mechanics"
     ],
-    "totalSeasons": 1
+    "totalSeasons": 2
   },
   "seasons": [
     {
       "year": 2026,
       "team": "政大Mechanics",
-      "number": "52",
+      "number": "989",
       "batting": {
         "games": 5,
         "pa": 5,
@@ -35,16 +35,53 @@
       "pitching": null,
       "pitchingCalculated": null,
       "rankings": {
-        "rc": 1082,
-        "hits": 1579,
-        "hr": 1173,
+        "rc": 1085,
+        "hits": 1581,
+        "hr": 1165,
+        "rbi": 1534,
+        "avg": 1140,
+        "w": 865,
+        "sv": 826,
+        "so": 1007,
+        "era": 1140,
+        "whip": 1140,
+        "fip": 0
+      }
+    },
+    {
+      "year": 2026,
+      "team": "政大Mechanics",
+      "number": "995",
+      "batting": {
+        "games": 5,
+        "pa": 5,
+        "ab": 4,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 1,
+        "so": 3,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 1084,
+        "hits": 1580,
+        "hr": 1164,
         "rbi": 1533,
-        "avg": 1135,
-        "w": 878,
-        "sv": 837,
-        "so": 1017,
-        "era": 1135,
-        "whip": 1135,
+        "avg": 1140,
+        "w": 854,
+        "sv": 815,
+        "so": 996,
+        "era": 1140,
+        "whip": 1140,
         "fip": 0
       }
     }
