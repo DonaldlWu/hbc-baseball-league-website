@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-20",
   "calendarRange": {
     "start": "2026-02",
     "end": "2027-02"
@@ -20,11 +20,11 @@
       {
         "teamId": "ROO",
         "teamName": "Line Drive",
-        "wins": 10,
+        "wins": 11,
         "losses": 0,
         "draws": 0,
-        "runsScored": 14.2,
-        "runsAllowed": 4.2
+        "runsScored": 15.0,
+        "runsAllowed": 3.818
       },
       {
         "teamId": "SCO",
@@ -72,6 +72,15 @@
         "runsAllowed": 5.0
       },
       {
+        "teamId": "ACE",
+        "teamName": "ACES",
+        "wins": 8,
+        "losses": 4,
+        "draws": 0,
+        "runsScored": 10.833,
+        "runsAllowed": 5.0
+      },
+      {
         "teamId": "MUZ",
         "teamName": "木柵OB",
         "wins": 7,
@@ -88,15 +97,6 @@
         "draws": 1,
         "runsScored": 8.0,
         "runsAllowed": 8.143
-      },
-      {
-        "teamId": "ACE",
-        "teamName": "ACES",
-        "wins": 7,
-        "losses": 4,
-        "draws": 0,
-        "runsScored": 11.364,
-        "runsAllowed": 5.182
       },
       {
         "teamId": "NTM-2026",
@@ -138,10 +138,10 @@
         "teamId": "TRO",
         "teamName": "楚奧特",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "draws": 0,
-        "runsScored": 9.75,
-        "runsAllowed": 10.667
+        "runsScored": 9.231,
+        "runsAllowed": 10.231
       },
       {
         "teamId": "REV",
@@ -156,10 +156,10 @@
         "teamId": "HOL",
         "teamName": "HOLYBAT",
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "draws": 1,
-        "runsScored": 8.083,
-        "runsAllowed": 11.417
+        "runsScored": 7.462,
+        "runsAllowed": 12.308
       },
       {
         "teamId": "NTE",
@@ -2434,10 +2434,10 @@
       "timeSlot": "中午",
       "startTime": "12:00",
       "endTime": "14:30",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null,
-      "sheetId": ""
+      "status": "finished",
+      "homeScore": 0,
+      "awayScore": 23,
+      "sheetId": "10dKuhmis24vuKSPLRWwdEacQEsil7G9mOCh0KpqsQ8k"
     },
     "2026104": {
       "date": "2026-12-19",
@@ -2447,7 +2447,7 @@
       "timeSlot": "下午",
       "startTime": "14:30",
       "endTime": "17:00",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2542,6 +2542,19 @@
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
+    },
+    "2026162": {
+      "date": "2026-12-19",
+      "homeTeam": "ACES",
+      "awayTeam": "楚奧特",
+      "venue": "",
+      "timeSlot": "",
+      "startTime": "",
+      "endTime": "",
+      "status": "finished",
+      "homeScore": 5,
+      "awayScore": 3,
+      "sheetId": "19sGKler1kRVTjr8pnggiDzDuwDx1UgtnLqwZyuJNoIs"
     }
   }
 }
