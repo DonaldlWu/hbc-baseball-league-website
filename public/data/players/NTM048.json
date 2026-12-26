@@ -2,13 +2,13 @@
   "id": "NTM048",
   "code": "NTM048",
   "name": "蔡明翰",
-  "photo": "https://lh3.googleusercontent.com/pw/AP1GczOiAd9qA1DWhNfVr81ff9yQd1a3g8Q6cYHBt4AoSw1BkliDzDFaTz9fTmZO5dTll-VXraqMrMrTvGZYcd8JGRo1UIlxlxc4u-KJP1AXC1zuW8yEPoowGuuFePmqkGOBDW_PycpPzgImhaa6FNFxOLVblww=310-h335-no",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczOywoXz7UZNkuNiqhDlF2muLTfK-6O-1qbzVtPMA9z5y3sD94-z4JmQhCsVVK-l7Wp69LSlHXBYixaepXeTfRqR6rloQMwS6eNXzdqn_b67pmjMagATAYWxSQZ4Z8mR7bVsEF347c-wgBoJEj-kiQ3ocQ=w911-h911-s-no-gm?authuser=0",
   "career": {
     "debut": 2026,
     "teams": [
       "政大Mechanics"
     ],
-    "totalSeasons": 2
+    "totalSeasons": 1
   },
   "seasons": [
     {
@@ -35,53 +35,16 @@
       "pitching": null,
       "pitchingCalculated": null,
       "rankings": {
-        "rc": 1085,
+        "rc": 1086,
         "hits": 1581,
-        "hr": 1165,
-        "rbi": 1534,
-        "avg": 1140,
-        "w": 865,
-        "sv": 826,
-        "so": 1007,
-        "era": 1140,
-        "whip": 1140,
-        "fip": 0
-      }
-    },
-    {
-      "year": 2026,
-      "team": "政大Mechanics",
-      "number": "995",
-      "batting": {
-        "games": 5,
-        "pa": 5,
-        "ab": 4,
-        "hits": 0,
-        "singles": 0,
-        "doubles": 0,
-        "triples": 0,
-        "hr": 0,
-        "rbi": 0,
-        "runs": 0,
-        "bb": 1,
-        "so": 3,
-        "sb": 0,
-        "sf": 0,
-        "totalBases": 0
-      },
-      "pitching": null,
-      "pitchingCalculated": null,
-      "rankings": {
-        "rc": 1084,
-        "hits": 1580,
         "hr": 1164,
         "rbi": 1533,
-        "avg": 1140,
-        "w": 854,
-        "sv": 815,
-        "so": 996,
-        "era": 1140,
-        "whip": 1140,
+        "avg": 1143,
+        "w": 865,
+        "sv": 826,
+        "so": 1009,
+        "era": 1143,
+        "whip": 1143,
         "fip": 0
       }
     }

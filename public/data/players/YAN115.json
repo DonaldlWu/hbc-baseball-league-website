@@ -1,0 +1,52 @@
+{
+  "id": "YAN115",
+  "code": "YAN115",
+  "name": "蔡忠霖",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczNj1f_f7Qt4FtGTYmKefNpXaHk2blnVAuOys_gtz06t4XdB2poLb1_vJSVC4BQ5RDRAyds0HdCE7ep1bCAStT7GIJJGMY32ehGFIdnTbbK8AQlNPhui1fWvN1AIqw5DZTOykbIeezlS31nEh_dkXXF8=w797-h911authuser=0",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "陽明OB"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "陽明OB",
+      "number": "7",
+      "batting": {
+        "games": 0,
+        "pa": 0,
+        "ab": 0,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": null,
+      "pitchingCalculated": null,
+      "rankings": {
+        "rc": 888,
+        "hits": 784,
+        "hr": 283,
+        "rbi": 702,
+        "avg": 1143,
+        "w": 557,
+        "sv": 518,
+        "so": 701,
+        "era": 1143,
+        "whip": 1143,
+        "fip": 0
+      }
+    }
+  ]
+}

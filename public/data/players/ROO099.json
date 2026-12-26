@@ -1,0 +1,76 @@
+{
+  "id": "ROO099",
+  "code": "ROO099",
+  "name": "陳彥宏",
+  "photo": "https://lh3.googleusercontent.com/pw/AP1GczPGCiCGClmfJMaW31BzCfIII8XHVA5hPKSmNGJFO4pJwjwe9ByLML4PIc_3wlE3JnHxlgAY-0pWSLgDPSfNbGjf_HOWbF_zVAG21Up_FOVu64JXQr_bEw0kritvaSGiocyj8ze5Su5XdrG1XjGcGt89=w671-h878",
+  "career": {
+    "debut": 2026,
+    "teams": [
+      "Line Drive"
+    ],
+    "totalSeasons": 1
+  },
+  "seasons": [
+    {
+      "year": 2026,
+      "team": "Line Drive",
+      "number": "100",
+      "batting": {
+        "games": 1,
+        "pa": 0,
+        "ab": 0,
+        "hits": 0,
+        "singles": 0,
+        "doubles": 0,
+        "triples": 0,
+        "hr": 0,
+        "rbi": 0,
+        "runs": 0,
+        "bb": 0,
+        "so": 0,
+        "sb": 0,
+        "sf": 0,
+        "totalBases": 0
+      },
+      "pitching": {
+        "games": 1,
+        "ip": 1,
+        "bf": 3,
+        "so": 1,
+        "bb": 0,
+        "h": 0,
+        "hr": 0,
+        "r": 0,
+        "er": 0,
+        "w": 0,
+        "l": 0,
+        "sv": 0,
+        "hld": 0,
+        "cs": 0,
+        "csAttempts": 0
+      },
+      "pitchingCalculated": {
+        "era": 0,
+        "whip": 0,
+        "fip": null,
+        "kPer9": 9,
+        "bbPer9": 0,
+        "hPer9": 0,
+        "csPercentage": 0
+      },
+      "rankings": {
+        "rc": 949,
+        "hits": 822,
+        "hr": 321,
+        "rbi": 740,
+        "avg": 1143,
+        "w": 1464,
+        "sv": 1425,
+        "so": 196,
+        "era": 1143,
+        "whip": 474,
+        "fip": 0
+      }
+    }
+  ]
+}
