@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-27",
   "calendarRange": {
     "start": "2026-02",
     "end": "2027-02"
@@ -1079,7 +1079,7 @@
       "timeSlot": "中午",
       "startTime": "10:00",
       "endTime": "12:30",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2543,7 +2543,7 @@
       "timeSlot": "上午",
       "startTime": "08:00",
       "endTime": "11:00",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2556,7 +2556,7 @@
       "timeSlot": "中午",
       "startTime": "11:00",
       "endTime": "14:00",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2569,7 +2569,7 @@
       "timeSlot": "下午",
       "startTime": "14:00",
       "endTime": "17:00",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2582,7 +2582,7 @@
       "timeSlot": "中午",
       "startTime": "12:00",
       "endTime": "14:30",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
@@ -2595,7 +2595,7 @@
       "timeSlot": "下午",
       "startTime": "14:30",
       "endTime": "17:00",
-      "status": "scheduled",
+      "status": "rain",
       "homeScore": null,
       "awayScore": null,
       "sheetId": ""
